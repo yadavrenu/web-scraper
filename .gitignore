@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.browser-profile/
+product_data.csv
+errors.log
+coverage/
+*.js.map
